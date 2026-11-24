@@ -11,7 +11,7 @@ seo:
   keyword: flat character
 ---
 
-Mr Collins in [*Pride and Prejudice*](https://www.gutenberg.org/ebooks/1342) is built almost entirely from one quality: pompous deference. Elizabeth Bennet, in the same novel, holds contradictions, misjudges the people she thinks she reads best and changes her mind. Both characters work, because Jane Austen knew what each one was for.
+Mr Collins in [*Pride and Prejudice*](https://www.gutenberg.org/ebooks/1342) is built almost entirely from one quality: pompous deference. Elizabeth Bennet, in the same novel, holds contradictions, misjudges the people she thinks she knows best and changes her mind. Both characters work, because Jane Austen knew what each one was for.
 
 That is the idea behind round and flat characters. A cast needs different amounts of depth, and the craft lies in giving each character the depth the story asks of them. This guide covers the definitions, a set of tests you can run on any character, when a flat character is the right choice and how to round one out when it needs more.
 
