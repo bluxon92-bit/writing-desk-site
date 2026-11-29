@@ -136,12 +136,19 @@ button { font-family: var(--sans); cursor: pointer; }
 
 /* Hero */
 .hero {
-  max-width: 1100px; margin: 0 auto;
-  padding: 80px 40px 64px;
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 64px; align-items: center;
+  max-width: 1320px; margin: 0 auto;
+  min-height: calc(100vh - 64px); min-height: calc(100svh - 64px);
+  padding: 48px 48px;
+  display: grid; grid-template-columns: 1fr;
+  gap: 32px; align-items: center; justify-items: center;
+  text-align: center;
 }
-.hero-text { }
+.hero-head { text-align: center; }
+.hero-text { display: flex; flex-direction: column; align-items: center; }
+.hero-text .hero-actions { justify-content: center; }
+.hero-text .privacy-note { justify-content: center; margin-top: 10px; }
+.hero-text .hero-sub { margin-left: auto; margin-right: auto; }
+.hero-screen--device { width: 100%; }
 .hero-pill {
   display: inline-flex; align-items: center; gap: 6px;
   font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
@@ -150,14 +157,14 @@ button { font-family: var(--sans); cursor: pointer; }
 }
 .hero-pill svg { width: 12px; height: 12px; fill: none; stroke: var(--purple); stroke-width: 2; }
 .hero h1 {
-  font-family: var(--serif); font-size: 48px; font-weight: 400;
-  line-height: 1.1; letter-spacing: -0.01em;
-  color: var(--ink); margin-bottom: 20px;
+  font-family: var(--serif); font-size: clamp(44px, 6vw, 84px); font-weight: 400;
+  line-height: 1.05; letter-spacing: -0.025em;
+  color: var(--ink); margin-bottom: 0;
 }
 .hero h1 em { font-style: italic; color: var(--purple); }
 .hero-sub {
-  font-size: 17px; color: var(--ink-muted); line-height: 1.75;
-  margin-bottom: 32px; font-weight: 300; max-width: 440px;
+  font-size: 19px; color: var(--ink-muted); line-height: 1.7;
+  margin-bottom: 32px; font-weight: 300; max-width: 560px;
 }
 .hero-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .privacy-note {
@@ -742,8 +749,8 @@ button { font-family: var(--sans); cursor: pointer; }
   }
   .about-hero-top { gap: 20px; }
   .about-photo { max-width: 240px; }
-  .hero { padding: 48px 24px 40px; }
-  .hero h1 { font-size: 36px; }
+  .hero { padding: 48px 24px 40px; min-height: 0; }
+  .hero h1 { font-size: 44px; }
   .features { padding: 0 24px 60px; }
   .features-hero, .pricing-hero, .about-hero { padding: 48px 24px 36px; }
   .pricing-grid, .principles-grid, .step-grid { grid-template-columns: 1fr; }

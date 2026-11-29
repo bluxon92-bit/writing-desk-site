@@ -165,7 +165,7 @@ function setBilling(mode) {
   var tocList = document.getElementById('post-toc-list');
   if (!content || !tocCard || !tocList) return;
 
-  var headings = content.querySelectorAll('h2, h3');
+  var headings = content.querySelectorAll('h2');
   if (headings.length === 0) return;
 
   var usedIds = {};
