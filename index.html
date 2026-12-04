@@ -124,10 +124,13 @@ seo:
 }
 </script>
 
+<link rel="stylesheet" href="{{ '/assets/css/home-demos.css' | relative_url }}">
+<script src="{{ '/assets/js/home-demos.js' | relative_url }}" defer></script>
+
 <div class="features">
 
   <!-- 01 Plot -->
-  <div class="feature-block scroll-fade">
+  <div class="feature-block scroll-fade hd-block">
     <div>
       <p class="feature-number">01</p>
       <span class="eyebrow">Plot with confidence</span>
@@ -136,13 +139,18 @@ seo:
       <ul class="feature-list">
         <li>Map your story chapter by chapter, scene by scene</li>
         <li>Built-in structure templates — three-act, Save the Cat, Hero's Journey, and more</li>
-        <li>Buil in character, world, and lore sheets</li>
+        <li>Built-in character, world, and lore sheets</li>
         <li>Your outline notes follow you into the editor automatically</li>
       </ul>
       <a href="{{ '/features/plot-your-novel/' | relative_url }}" class="btn btn-ghost">Explore the Plotter →</a>
     </div>
-    <div class="feature-screen feature-graphic">
-      <img src="https://res.cloudinary.com/dnkddcxrt/image/upload/v1785271716/story_ploter_timeline_view_slhz9r.png" alt="Story Plotter Timeline view in Writing Desk" style="width:100%;height:auto;display:block;border-radius:inherit;" />
+    <div class="feature-screen hd-wrap hd" role="group" aria-label="Interactive Story Plotter timeline: drag cards between chapters and threads">
+<div class="stage">
+    <div class="note" style="right:6%;top:8px;transform:rotate(3deg)">drag a card to a new spot<svg viewBox="0 0 46 30" style="transform:scaleX(-1)"><path d="M2 6c14-6 28 0 36 16M38 22l-8-1M38 22l1-8"/></svg></div>
+    <div class="win" style="margin-top:20px"><div class="tb"><i></i><i></i><i></i><b class="wd"></b><span class="proj">Story Plotter</span><span class="sp"></span>
+      <span class="seg" id="plotSeg"><button data-v="text">Text</button><button data-v="board">Board</button><button data-v="timeline" class="on">Timeline</button></span></div>
+      <div class="plot-wrap" id="plotMount"></div></div>
+  </div>
     </div>
   </div>
 
@@ -155,23 +163,60 @@ seo:
   </div>
 
   <!-- 02 Write -->
-  <div class="feature-block reverse scroll-fade">
+  <div class="feature-block reverse scroll-fade hd-block">
     <div>
       <p class="feature-number">02</p>
       <span class="eyebrow">Write without distraction</span>
       <h2>Nowhere to be<br><em>but the page.</em></h2>
       <p class="feature-body">Writing Desk is your dedicated writing space. A clean, distraction-free zone, available on Mac, iPhone, and iPad, with everything you need within reach.</p>
       <ul class="feature-list">
-        <li>The Pad — per-chapter scratchpad, pulls notes from your Plotter</li>
+        <li>The Pad — a free-form scratchpad for every chapter and scene, with notes pulled from the Plotter</li>
         <li>Tabs — open any reference alongside your manuscript</li>
-        <li>Focus Mode — one click takes everything unnecessary out of sight</li>
+        <li>Focus Mode — one click hides everything but the page</li>
         <li>Dark Mode - for those late night writing sessions</li>
         <li>Research Assistant — answers without the rabbit hole</li>
       </ul>
       <a href="{{ '/features/distraction-free-writing-app/' | relative_url }}" class="btn btn-ghost">See the writing environment →</a>
     </div>
-    <div class="feature-screen feature-graphic">
-      <img src="https://res.cloudinary.com/dnkddcxrt/image/upload/v1785271714/manuscript_in_focus_mode_x84vbj.png" alt="Manuscript in Focus Mode in Writing Desk" style="width:100%;height:auto;display:block;border-radius:inherit;" />
+    <div class="feature-screen hd-wrap hd" role="group" aria-label="Interactive writing window with a Manuscript and Pad sidebar, Focus Mode and Dark Mode">
+<div class="stage">
+    <div class="note" style="left:5%;top:10px;transform:rotate(-3deg)">flip to the Pad tab<svg viewBox="0 0 46 30"><path d="M2 6c14-6 28 0 36 16M38 22l-8-1M38 22l1-8"/></svg></div>
+    <div class="win" id="writeWin" style="margin-top:22px">
+      <div class="tb"><i></i><i></i><i></i><b class="wd"></b><span class="proj">Great Expectations</span></div>
+      <div class="mini-tools"><span>☰</span><span>↶</span><span>↷</span><span class="chip">Normal ⇕</span><span><b>B</b></span><span><i>I</i></span><span><u>U</u></span><span class="push">Save</span><span class="an">☆ Analysis</span></div>
+      <div class="win-body" style="grid-template-columns:230px 1fr;min-height:480px">
+        <div class="side">
+          <div class="side-tabs" id="sideTabs"><button class="on" data-p="ms">Manuscript</button><button data-p="pad">Pad</button></div>
+          <div id="side-ms">
+            <h6>MANUSCRIPT</h6>
+            <div class="it" style="font-weight:700;opacity:.6;font-size:10.5px">GREAT EXPECTATIONS</div>
+            <div class="it on">Chapter 1 <small>›</small></div>
+            <div class="it">Chapter 2 <small>›</small></div>
+            <div class="it">Chapter 3 <small>›</small></div><div class="it">Chapter 4 <small>›</small></div>
+            <div class="gap"></div><h6>RESOURCES</h6><div class="it">Pip <small>Character</small></div><div class="it">Satis House <small>Place</small></div>
+            <div class="foot">186,000 words</div>
+          </div>
+          <div id="side-pad" hidden>
+            <h6>CHAPTER 1</h6>
+            <div class="padnotes" contenteditable="true" spellcheck="false" aria-label="Free-form notes">Tone: dry humour, an adult looking back.<br>Introduce Mrs. Joe Gargery early.<br>Five little brothers: mention again later?</div>
+            <h6 style="margin-top:14px">SCENE CARDS <span style="float:right;letter-spacing:0;color:var(--purple)" id="padCount">1</span></h6>
+            <div id="padCards"></div>
+            <button class="pullbtn" id="pullBtn">＋ Pull from Plotter</button>
+            <div class="pullmenu" id="pullMenu"></div>
+          </div>
+        </div>
+        <div class="paper" id="wPaper"><div class="flow" id="wFlow">
+          <div class="kick">Great Expectations</div><h5>Chapter 1</h5><div class="stars">***</div>
+          <p class="cur">My father's family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. So, I called myself Pip, and came to be called Pip.</p>
+          <p id="wLast">I give Pirrip as my father's family name, on the authority of his tombstone and my sister - Mrs. Joe Gargery, who married the blacksmith. As I never saw my father or my mother, and never saw any likeness of either of them (for their days were long before the days of photographs), my first fancies regarding what they were like, were unreasonably derived from their tombstones.</p>
+        </div><button class="exitfocus" id="exitF">Exit Focus Mode</button></div>
+      </div>
+    </div>
+    <div class="ctrls">
+      <button class="cpill" data-t="focus">◐ Focus Mode</button>
+      <button class="cpill" data-t="dark">☾ Dark Mode</button>
+    </div>
+  </div>
     </div>
   </div>
 
@@ -184,23 +229,46 @@ seo:
   </div>
 
   <!-- 03 Edit -->
-  <div class="feature-block scroll-fade">
+  <div class="feature-block scroll-fade hd-block">
     <div>
       <p class="feature-number">03</p>
       <span class="eyebrow">Edit boldly</span>
       <h2>See it again,<br><em>for the first time.</em></h2>
       <p class="feature-body">A beta reader isn't always at hand, and a second pair of eyes shouldn't have to wait. Writing Desk's editorial tools give you fast, honest feedback on your prose whenever you need it.</p>
       <ul class="feature-list">
-        <li>Proofreader — grammar and style corrections as you type, always running locally</li>
+        <li>Proofreader — grammar and style corrections</li>
         <li>Prose Analysis — passive voice, filter words, sentence rhythm and more</li>
         <li>AI Editor — developmental, line edit, beta reader, and world consistency modes</li>
-        <li>Chapter Variants — experiment freely, your original always intact</li>
+        <li>Chapter Variants — create new versions of your chapter side by side with your original remaining intact</li>
         <li>Version History — edit boldly, knowing you can always go back</li>
       </ul>
       <a href="{{ '/features/novel-editing-software/' | relative_url }}" class="btn btn-ghost">Explore editorial tools →</a>
     </div>
-    <div class="feature-screen feature-graphic">
-      <img src="https://res.cloudinary.com/dnkddcxrt/image/upload/v1785271715/editorial_review_dfzlcl.png" alt="Editorial review in Writing Desk" style="width:100%;height:auto;display:block;border-radius:inherit;" />
+    <div class="feature-screen hd-wrap hd" role="group" aria-label="Interactive editorial review in Writing Desk: accept or dismiss suggestions">
+<div class="stage">
+    <div class="note" style="left:6%;top:8px;transform:rotate(-3deg)">try the four modes<svg viewBox="0 0 46 30"><path d="M2 6c14-6 28 0 36 16M38 22l-8-1M38 22l1-8"/></svg></div>
+    <div class="win" style="margin-top:20px">
+      <div class="tb"><i></i><i></i><i></i><b class="wd"></b><span class="proj">Great Expectations</span></div>
+      <div class="win-body" style="grid-template-columns:1fr 250px;min-height:430px">
+        <div class="paper" style="padding:26px 30px">
+          <div class="kick">Great Expectations</div><h5>Chapter 1</h5><div class="stars">***</div>
+          <p>As I never saw my father or my mother, and never saw any likeness of either of them (for their days were long before the days of photographs), my first fancies regarding what they were like, <span class="hl-p" id="sp2" title="Passive voice">were unreasonably derived</span> from their tombstones.</p>
+          <p>The shape of the letters on my father's, <span class="hl-f" id="sp1" title="Filter phrase">gave me an odd idea that he was</span> a square, stout, dark man, with curly black hair.</p>
+          <p style="font-family:var(--sans);font-size:10.5px;color:var(--mute);text-indent:0;margin-top:14px;display:flex;gap:14px"><span><i style="display:inline-block;width:9px;height:9px;background:rgba(183,121,31,.4);border-radius:2px;margin-right:5px"></i>Filter words</span><span><i style="display:inline-block;width:9px;height:9px;background:rgba(192,72,63,.35);border-radius:2px;margin-right:5px"></i>Passive voice</span></p>
+        </div>
+        <div class="rail">
+          <h6>Editorial Review <span>✕</span></h6>
+          <div class="mode-tabs" id="modes">
+            <button data-m="dev"><svg viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" rx="2"/><path d="M2 6h12"/></svg>Developmental</button>
+            <button data-m="line" class="on"><svg viewBox="0 0 16 16"><path d="M2 4h12M2 8h8M2 12h10"/></svg>Line Editor</button>
+            <button data-m="beta"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M5.5 9.5c1.4 1.6 3.6 1.6 5 0"/></svg>Beta Reader</button>
+            <button data-m="world"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2c-3 3-3 9 0 12M8 2c3 3 3 9 0 12"/></svg>World Editor</button>
+          </div>
+          <div id="modeBody"></div>
+        </div>
+      </div>
+    </div>
+  </div>
     </div>
   </div>
 
@@ -213,7 +281,7 @@ seo:
   </div>
 
   <!-- 04 Track -->
-  <div class="feature-block reverse scroll-fade">
+  <div class="feature-block reverse scroll-fade hd-block">
     <div>
       <p class="feature-number">04</p>
       <span class="eyebrow">Track your writing</span>
@@ -227,8 +295,15 @@ seo:
       </ul>
       <a href="{{ '/features/writing-tracker-app/' | relative_url }}" class="btn btn-ghost">See the Writing Tracker →</a>
     </div>
-    <div class="feature-screen feature-graphic">
-      <img src="https://res.cloudinary.com/dnkddcxrt/image/upload/v1783702198/writing_tracker_overview_z5vsex.png" alt="Writing Tracker overview in Writing Desk" style="width:100%;height:auto;display:block;border-radius:inherit;" />
+    <div class="feature-screen hd-wrap hd" role="group" aria-label="Interactive writing tracker showing streaks, progress and daily goals">
+<div class="stage" style="padding-bottom:36px">
+    <div class="note" style="right:5%;top:10px;transform:rotate(3deg)">change your daily goal<svg viewBox="0 0 46 30" style="transform:scaleX(-1)"><path d="M2 6c14-6 28 0 36 16M38 22l-8-1M38 22l1-8"/></svg></div>
+    <div class="stats" style="margin-top:22px">
+      <div class="stats-head"><div style="display:flex;gap:8px;align-items:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="var(--purple)" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="9" width="3" height="5" rx=".5"/><rect x="6.5" y="6" width="3" height="8" rx=".5"/><rect x="11" y="3" width="3" height="11" rx=".5"/></svg>Writing stats</div><span>Great Expectations · Charles Dickens</span></div>
+      <div class="tabs" id="stTabs"><button class="on" data-s="ov">Overview</button><button data-s="hi">History</button><button data-s="go">Goals</button></div>
+      <div class="stats-body" id="stBody"></div>
+    </div>
+  </div>
     </div>
   </div>
 
@@ -241,7 +316,7 @@ seo:
   </div>
 
   <!-- 05 Format -->
-  <div class="feature-block scroll-fade">
+  <div class="feature-block scroll-fade hd-block">
     <div>
       <p class="feature-number">05</p>
       <span class="eyebrow">Professional formatting</span>
@@ -255,29 +330,84 @@ seo:
       </ul>
       <a href="{{ '/features/book-formatting-tool/' | relative_url }}" class="btn btn-ghost">See formatting options →</a>
     </div>
-    <div class="feature-screen feature-graphic">
-      <img src="https://res.cloudinary.com/dnkddcxrt/image/upload/v1783702197/formatter_designer_hero_image_fu20jl.png" alt="Writing Desk Formatter designer view" style="width:100%;height:auto;display:block;border-radius:inherit;" />
+    <div class="feature-screen hd-wrap hd" role="group" aria-label="Interactive Formatter: change the font, heading size, drop caps and scene breaks">
+<div class="stage">
+    <div class="note" style="left:6%;top:8px;transform:rotate(-3deg)">restyle the page live<svg viewBox="0 0 46 30"><path d="M2 6c14-6 28 0 36 16M38 22l-8-1M38 22l1-8"/></svg></div>
+    <div class="win" style="margin-top:20px">
+      <div class="tb"><i></i><i></i><i></i><b class="wd"></b><span class="proj">Formatter</span><span class="sp"></span><span class="proj r">Structure · <u style="text-decoration:none;font-weight:700;color:#2b2466">Design</u> · Export</span></div>
+      <div class="fm">
+        <div class="fm-side" id="fmSide">
+          <h6 style="margin-top:0">BODY FONT</h6>
+          <button class="fopt on" data-f="'EB Garamond',Garamond,Georgia,serif"><b style="font-family:'EB Garamond',Georgia,serif">EB Garamond</b><small>Classic literary serif</small></button>
+          <button class="fopt" data-f="'Libre Baskerville',Baskerville,Georgia,serif"><b style="font-family:'Libre Baskerville',Georgia,serif;font-size:12px">Libre Baskerville</b><small>Crisp, modern traditional</small></button>
+          <button class="fopt" data-f="'Lora',Georgia,serif"><b style="font-family:'Lora',serif">Lora</b><small>Contemporary serif</small></button>
+          <h6>HEADING SIZE</h6><span class="seg" id="hs"><button data-h="15px">Small</button><button data-h="20px" class="on">Medium</button><button data-h="26px">Large</button></span>
+          <div class="row2" style="margin-top:8px"><span>Drop caps</span><button class="sw on" id="drop"></button></div>
+          <h6>SCENE BREAK</h6><span class="seg" id="sbk"><button data-g="***" class="on">***</button><button data-g="❦">❦</button><button data-g="∴">∴</button></span>
+          <div class="exports"><span class="exp on">PDF</span><span class="exp on">EPUB</span><span class="exp" id="docx">.docx</span></div>
+          <button class="cont" id="cont">Continue to export →</button>
+        </div>
+        <div class="fm-main">
+          <div class="book-pg" id="bk">
+            <h4>Chapter 1</h4>
+            <p class="f">My father's family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. So, I called myself Pip, and came to be called Pip.</p>
+            <p>I give Pirrip as my father's family name, on the authority of his tombstone and my sister - Mrs. Joe Gargery, who married the blacksmith.</p>
+            <div class="sb" id="sbg">***</div>
+            <p class="f">As I never saw my father or my mother, and never saw any likeness of either of them (for their days were long before the days of photographs), my first fancies regarding what they were like, were unreasonably derived from their tombstones.</p>
+            <div class="pn">1</div>
+          </div>
+          <div class="stamp" id="stamp">✓ Book exported: PDF + EPUB</div>
+        </div>
+      </div>
+    </div>
+  </div>
     </div>
   </div>
 
   <!-- 06 Mobile app -->
-  <div class="feature-block reverse scroll-fade">
+  <div class="feature-block reverse scroll-fade hd-block">
     <div>
       <p class="feature-number">06</p>
       <span class="eyebrow">The mobile app</span>
       <h2>Your manuscript,<br><em>wherever you are.</em></h2>
-      <p class="feature-body">The Writing Desk mobile app for iPhone and iPad keeps the books, documents and notes you choose to sync. Read on the train, capture ideas as notes, and make edits that come back to your Mac for you to review.</p>
+      <p class="feature-body">Read on the train, capture ideas as notes, and edit your manuscript on the go with the Writing Desk mobile app for iOS.</p>
       <ul class="feature-list">
         <li>Read your synced books and documents, online or off</li>
         <li>Capture notes that appear on your Mac too</li>
-        <li>Edit on your phone, then accept or reject each change on your Mac</li>
+        <li>Edits sync back to your mac to be reviewed, accepted or rejected</li>
         <li>Sync only what you choose, one book or document at a time</li>
       </ul>
-      <a href="{{ '/features/novel-writing-app-for-iphone/' | relative_url }}" class="btn btn-ghost">See how the mobile app works →</a>
+      <a href="{{ '/features/novel-writing-app-for-iphone/' | relative_url }}" class="btn btn-ghost">Learn more →</a>
       <a href="https://apps.apple.com/gb/app/writing-desk-novelist-app/id6821668661" class="btn btn-ghost" rel="noopener">Get the mobile app →</a>
     </div>
-    <div class="feature-screen feature-graphic" style="border:0;border-radius:0;box-shadow:none;background:none;overflow:visible">
-      <img src="https://res.cloudinary.com/dnkddcxrt/image/upload/f_auto,q_auto,w_1400/v1793970784/out_strip_blog_transparent_1_ohbp0o.png" width="1400" height="973" alt="Three screens from the Writing Desk mobile app: a manuscript chapter with a tracked edit, the Notes list, and the Your books screen" style="width:100%;height:auto;display:block;" loading="lazy" />
+    <div class="feature-screen hd-wrap hd" role="group" aria-label="Interactive mobile app screens: a manuscript chapter with a tracked edit, the Notes list and the Your books screen">
+<div class="stage purple" style="padding:56px 22px 40px">
+    <div class="note" style="left:5%;top:14px;transform:rotate(-3deg)">tap the edit, search, add a note<svg viewBox="0 0 46 30"><path d="M2 6c14-6 28 0 36 16M38 22l-8-1M38 22l1-8"/></svg></div>
+    <div class="phones">
+      <div class="pcol"><h4>Keep writing,<br>wherever you are</h4>
+        <div class="phone"><div class="scr"><div class="isl"></div><div class="stb"><span>9:41</span><span>●●● ▮</span></div>
+          <div class="p1h"><div><b>‹ Chapter 1</b><small id="mMeta">1,432 words · saved on this phone · 1 waiting on your Mac</small></div><button class="syncb" id="mSync">⇧ Sync <em id="mCnt">1</em></button></div>
+          <div class="p1b"><b class="ch">Chapter 1</b><i class="sub">Great Expectations</i>
+            My father's family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. So, I called myself Pip, and came to be called Pip.
+            <p>I give Pirrip as my father's family name, on the authority of his tombstone and my sister - Mrs. Joe Gargery, who married the blacksmith.</p>
+            <p>As I never saw my father or my mother, my first fancies regarding what they were like, <button class="tc" id="mEdit"><span class="del">were unreasonably derived</span><span class="ins">I unreasonably took</span></button> from their tombstones.</p></div>
+          <div class="p1t"><span>↶</span><span>↷</span><b>B</b><i>I</i><u>U</u><s>S</s><span>H3</span><span>☰</span></div></div></div></div>
+      <div class="pcol"><h4>Capture the idea<br>before it slips</h4>
+        <div class="phone"><div class="scr dk"><div class="isl"></div><div class="stb"><span>9:41</span><span>●●● ▮</span></div>
+          <div class="p2h"><span class="lgw"><i class="lg"></i>Writing Desk</span><span>☁ ☰</span></div>
+          <div class="p2t">Notes</div>
+          <input class="p2s" id="nSearch" placeholder="Search notes" aria-label="Search notes">
+          <div class="p2l" id="nList"></div>
+          <button class="fab" id="fab" aria-label="New note">+</button>
+          <div class="p2tab"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 5 8 4.5 4 4.5v13c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-13c-4 0-6.5.5-8 2zM12 6.5v13"/></svg><em>Manuscripts</em></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></svg><em>Documents</em></span><span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h10M5 3v18h13v-9M9 9h4M15.5 11.5l5-5-2-2-5 5-.5 2.5z"/></svg><em>Notes</em></span></div></div></div></div>
+      <div class="pcol"><h4>Your manuscripts,<br>in your pocket</h4>
+        <div class="phone"><div class="scr"><div class="isl"></div><div class="stb"><span>9:41</span><span>●●● ▮</span></div>
+          <div class="p2h lt"><span class="lgw"><i class="lg"></i>Writing Desk</span><span>☁ ☰</span></div>
+          <div class="p3t">Your books <small id="bCount">3 synced</small></div>
+          <div class="p3g" id="bGrid"></div>
+          <div class="p2tab lt"><span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 5 8 4.5 4 4.5v13c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-13c-4 0-6.5.5-8 2zM12 6.5v13"/></svg><em>Manuscripts</em></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></svg><em>Documents</em></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h10M5 3v18h13v-9M9 9h4M15.5 11.5l5-5-2-2-5 5-.5 2.5z"/></svg><em>Notes</em></span></div></div></div></div>
+    </div>
+  </div>
     </div>
   </div>
 
