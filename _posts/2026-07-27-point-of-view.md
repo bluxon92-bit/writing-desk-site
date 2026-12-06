@@ -11,11 +11,11 @@ seo:
   keyword: point of view in fiction
 ---
 
-POV broke my second novel.
+Selecting the right point of view for a story is something I have struggled with
 
-I'd written sixty thousand words in close third person before I admitted to myself that the story was fighting the choice. The protagonist's inner life, her unreliability, the gap between what she believed and what was actually happening, required first person. The intimacy, the confined perspective, the voice. In third person, she kept slipping into the background of her own story.
+I always liked the idea of first person, and started drafting my first novel in it. About halfway through I realised I wanted to flesh out other characters in the narrtive, give their perspective on things and expand the world-building beyond what the protagonist would realistically be aware of. First person was to constricting, too limiting for the scope of the story I was trying to tell. 
 
-I rewrote it. Every scene. It took three months and was completely worth it.
+So I took it back to the drawing board. A lot of what I'd written was salvageable, moving the story to third person limited. And this freed me up to add in new perspectives and build tension between the reader knew what the protagonists didn't. 
 
 POV isn't a stylistic preference. It's a structural decision that shapes every sentence in your novel. Choose wrong and you'll feel the friction for the entire draft. This is what I wish someone had explained to me before I made that mistake.
 
@@ -43,6 +43,8 @@ The story is told by a character inside it, usually the protagonist. The reader 
 
 **Works well for:** Literary fiction, crime and thriller with a strongly voiced detective, YA, horror, any story where the narrator's interiority is the subject.
 
+Read our guide to [first person point of view](/blog/first-person-pov/) here for a more detailed breakdown of this POV.
+
 ---
 
 ## Third Person Limited
@@ -60,6 +62,8 @@ This is the dominant POV in commercial fiction for good reason. It gives you the
 **Common mistake:** Head-hopping, jumping between characters' thoughts within a single scene without signalling the shift. Readers can track one mind at a time. Stay in one head per scene.
 
 **Works well for:** Most commercial fiction, fantasy, thriller, romance, literary fiction. If you're not sure which POV to use, start here.
+
+Read our guide to [third person point of view](/blog/third-person-limited-vs-omniscient/) here for a more detailed breakdown of this POV.
 
 ---
 
@@ -79,6 +83,8 @@ It's less common now, and for practical reasons. Readers have come to expect dee
 
 **Works well for:** Epic fantasy, saga-style historical fiction, stories with large ensemble casts where no single character is the clear emotional centre.
 
+Read our guide to [third person point of view](/blog/third-person-limited-vs-omniscient/) here for a more detailed breakdown of this POV.
+
 ---
 
 ## Second Person
@@ -90,6 +96,8 @@ The narrator addresses the reader as "you." It's rare in novel-length fiction fo
 I've used it for short fiction. I wouldn't attempt a full novel in second person without a very specific reason for why the story couldn't be told any other way.
 
 **Works well for:** Experimental literary fiction, psychological horror where you want the reader to feel implicated, short fiction.
+
+Read our guide to [second person point of view](/blog/second-person-pov/) here for a more detailed breakdown of this POV.
 
 ---
 

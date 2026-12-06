@@ -22,7 +22,7 @@ In first person point of view, a character in the story narrates it, using *I*, 
 **First person:** I pushed open the door and waited for the room to go quiet.
 **Third person:** She pushed open the door and waited for the room to go quiet.
 
-The events are the same. The difference is the relationship between narrator and reader. In first person, the narrator is a character with a voice, opinions and blind spots, and the reader is listening to them speak. For the wider picture, see our guide to [point of view](/blog/point-of-view/).
+The events are the same. The difference is the relationship between narrator and reader. In first person, the narrator is a character with a voice, opinions and blind spots, and the reader is listening to them speak. For the wider picture, see our guide to [point of view](/blog/point-of-view/) or read our guides to [second person POV](/blog/second-person-pov/) and [third person POV](/blog/third-person-limited-vs-omniscient/) for break downs.
 
 ## What types of first person narrator are there?
 
