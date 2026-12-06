@@ -11,9 +11,13 @@ seo:
   keyword: how to do a structural edit
 ---
 
-Editing a finished draft is daunting because it's hard to know where to start. The structural pass is where you start, and what it finds decides everything that follows. You can do it yourself, without hiring anyone. 
+Editing a finished draft is daunting. You've already spent months getting to this point. And now you have 80,000+ words that need revising. Now, before you do anything else take a moment to celebrate the fact that you've finished your first draft. Ride that high for a moment and put the manuscript aside. 
 
-This guide gives you six steps, a checklist of what to look for, and a real example: what one read turned up in my 103,000-word fantasy novel, and how I did that read with the Writing Desk app.
+When you're ready, it's time to get stuck back in. Because the work is far from finished, the first draft gets the story down on paper, the shape, the characters, the general structure. It is the editing though, where you take your first draft and turn it into a novel. 
+
+To make this editing phase more manageable, something I've been trying to do for years, it helps to break it down into clear phases. What you don't want to be doing is trying to do everything in one pass. So, where do you start?
+
+The answer is with a high-level structural pass. You need to read your entire novel back as a reader might. This is where you look at the big picture, identify strengths and weaknesses, pacing issues, chapters that work and ones that don't, consistency issues and character motivation problems. 
 
 ## What a structural edit is
 
