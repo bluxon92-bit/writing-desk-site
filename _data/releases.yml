@@ -1,0 +1,121 @@
+# Release notes shown on /releases/. Newest month first; newest entry first inside a month.
+# type: new | improved   (label overrides the badge text, e.g. Launch)
+# visual: key used by _includes/release-visual.html
+# github: the latest GitHub release in that month. Adjust if a tag name differs.
+- id: december-2026
+  name: December 2026
+  github: https://github.com/bluxon92-bit/writing-desk-release/releases/tag/v0.3.8
+  entries:
+    - id: copy-for-your-blog-platform
+      type: new
+      title: Copy for your blog platform
+      visual: copy-for
+      desc: Write in Writing Desk, then paste straight into Substack, Medium, WordPress, Webflow, HubSpot, Squarespace or Ghost. Headings, lists, links, quotes and code arrive as real formatting. You can also copy as clean HTML, Markdown or plain text.
+    - id: images-in-markdown-documents
+      type: new
+      title: Add images to Markdown documents
+      visual: md-images
+      desc: Drag an image in, paste one from your clipboard or use the new toolbar button. Images are saved in a folder beside your document and travel with it when you Save As or move it.
+    - id: table-picker
+      type: new
+      title: Table picker
+      visual: table-picker
+      desc: Choose the size of your table as you insert it.
+    - id: manuscript-sidebar
+      type: improved
+      title: Manuscript sidebar
+      visual: sidebar
+      desc: A cleaner design, and you can now link more than one reference folder to a manuscript.
+- id: november-2026
+  name: November 2026
+  github: https://github.com/bluxon92-bit/writing-desk-release/releases/tag/v0.3.7
+  entries:
+    - id: manage-projects-from-the-list
+      type: improved
+      title: Manage projects from the list
+      visual: project-menu
+      desc: Each project has a menu to rename it, edit its settings, remove it from the list or move it to the Trash. Project name and file name stay in step.
+    - id: drag-documents-into-folders
+      type: improved
+      title: Drag documents into folders
+      visual: drag-folder
+      desc: On the Documents page, drag a file into a folder to move it. Sync follows the move, so a synced document stays one document on your phone.
+    - id: no-duplicate-tabs
+      type: improved
+      title: No more duplicate tabs
+      visual: existing-tab
+      desc: Open a document that is already open and Writing Desk takes you to its tab instead of making a second one.
+    - id: start-a-book-on-your-phone
+      type: new
+      title: Start a book on your phone
+      visual: start-on-phone
+      desc: Books begun on your phone appear in a new From your phone section on the home screen. Choose Sync to this Mac and Writing Desk brings the book over as a new project.
+    - id: add-chapters-from-your-phone
+      type: new
+      title: Add chapters from your phone
+      visual: phone-chapter
+      desc: A chapter added on your phone arrives as a suggestion at the end of your document. Accept it to insert Chapter N, or keep it as a separate copy.
+    - id: sync-your-books-to-your-phone
+      type: new
+      title: Sync your books to your phone
+      visual: sync-books
+      desc: Turn on sync for a book with the cloud icon beside the file name and it appears on your phone. Each save sends your chapters across a moment later, and your Mac stays the source of truth.
+    - id: sync-documents-to-your-phone
+      type: new
+      title: Sync documents to your phone
+      visual: sync-docs
+      desc: Markdown files, Word files and Writing Desk documents can sync too. You pick them one at a time, so nothing leaves your Mac until you say so.
+    - id: phone-edits-come-back-to-your-mac
+      type: new
+      title: Phone edits come back to your Mac
+      visual: phone-edits
+      desc: Edits made on your phone arrive as suggestions in the comments panel, marked as edited, added or removed. Accept or reject each one, and nothing in the file changes until you do. Markdown and Word files merge back by paragraph.
+    - id: notes-sync-both-ways
+      type: new
+      title: Notes sync both ways
+      visual: notes-sync
+      desc: Capture a note on your phone and find it on your Mac, or the other way round. Notes sit at the bottom of the file-name dropdown with an unread count.
+    - id: fiction-or-non-fiction-review
+      type: new
+      title: Fiction or non-fiction editorial review
+      visual: editorial-switch
+      desc: Editorial Review has a Fiction and Non-fiction switch for documents, and Writing Desk remembers your choice for each file.
+    - id: edit-links-in-place
+      type: improved
+      title: Edit links in place
+      visual: link-box
+      desc: Click linked text and a small box opens where you can change the text or address, remove the link or open it. The box now appears under your selection, including when you use ⌘K.
+    - id: tables-that-stay-tables
+      type: improved
+      title: Tables that stay tables
+      visual: word-tables
+      desc: Word tables now come in as plain tables instead of a header on every row, and tables export as real tables in Word and Markdown.
+- id: october-2026
+  name: October 2026
+  github: https://github.com/bluxon92-bit/writing-desk-release/releases/tag/v0.3.0
+  entries:
+    - id: documents-for-everything-you-write
+      type: new
+      title: Documents for everything you write
+      visual: documents
+      desc: A new document is a Markdown file you can convert to a Writing Desk document at any time. Notes, essays, articles and ideas each get a home without needing a full project.
+    - id: open-word-and-markdown-files
+      type: new
+      title: Open Word and Markdown files directly
+      visual: open-files
+      desc: Open, edit and autosave .docx and .md files, and they stay in their original format on disk. Writing Desk also appears in Finder's Open With menu.
+    - id: editorial-feedback-for-non-fiction
+      type: new
+      title: Editorial feedback for non-fiction
+      visual: nonfiction
+      desc: Markdown and Word files get a stripped-back side panel and a non-fiction editorial lens for articles and short-form writing.
+- id: august-2026
+  name: August 2026
+  github: https://github.com/bluxon92-bit/writing-desk-release/releases/tag/v0.2.1
+  entries:
+    - id: writing-desk-launches
+      type: new
+      label: Launch
+      title: Writing Desk launches
+      visual: launch
+      desc: One place for a novel, from first idea to finished book. Plot with story structure templates, write without distraction, edit with an AI editor that never writes your prose, format for EPUB and print PDF, and track your progress as you go.

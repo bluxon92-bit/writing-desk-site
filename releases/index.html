@@ -1,0 +1,67 @@
+---
+layout: default
+title: "Release Notes — What's New in Writing Desk"
+description: "Every new feature and improvement in Writing Desk, month by month. Search the release notes, filter by new or improved, or jump straight to a month."
+permalink: /releases/
+seo:
+  keyword: writing desk release notes
+---
+
+{% include releases-styles.html %}
+
+<div class="rel-hero">
+  <span class="eyebrow">Release notes</span>
+  <h1>Always <em>getting better.</em></h1>
+  <p>Every new feature and improvement in Writing Desk, month by month.</p>
+</div>
+
+<div class="rel-wrap">
+
+  <div class="rel-bar" id="rel-bar" role="search" hidden>
+    <div class="rel-search">
+      <label class="rel-sr" for="rel-q">Search release notes</label>
+      <input type="search" id="rel-q" placeholder="Search release notes" autocomplete="off">
+    </div>
+    <div class="rel-chips" role="group" aria-label="Filter by type">
+      <button type="button" class="rel-chip" data-type="all" aria-pressed="true">All</button>
+      <button type="button" class="rel-chip" data-type="new" aria-pressed="false">New</button>
+      <button type="button" class="rel-chip" data-type="improved" aria-pressed="false">Improved</button>
+    </div>
+    <div class="rel-month-select">
+      <label class="rel-sr" for="rel-month">Jump to month</label>
+      <select id="rel-month">
+        <option value="">All months</option>
+        {% for month in site.data.releases %}<option value="{{ month.id }}">{{ month.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+  </div>
+  <p class="rel-status" id="rel-status" aria-live="polite"></p>
+
+  {% for month in site.data.releases %}
+  <section class="rel-month" id="{{ month.id }}" data-month="{{ month.id }}" aria-labelledby="{{ month.id }}-h">
+    <div class="rel-month-head">
+      <h2 id="{{ month.id }}-h">{{ month.name }}</h2>
+      <a class="rel-gh" href="{{ month.github }}" target="_blank" rel="noopener">Release notes on GitHub ↗</a>
+    </div>
+    {% for e in month.entries %}
+    {% assign badge = e.label | default: e.type | capitalize %}
+    <article class="rel-entry" id="{{ e.id }}" data-type="{{ e.type }}" data-search="{{ e.title | append: ' ' | append: e.desc | append: ' ' | append: badge | downcase | escape }}">
+      <div class="rel-visual">{% include release-visual.html visual=e.visual %}</div>
+      <div class="rel-text">
+        <span class="rel-tag">{{ badge }}</span>
+        <h3><a href="#{{ e.id }}">{{ e.title }}</a></h3>
+        <p>{{ e.desc }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+  {% endfor %}
+
+  <div class="rel-empty" id="rel-empty" hidden>
+    <p>No release notes match that search.</p>
+    <button type="button" class="rel-reset" id="rel-reset">Clear filters</button>
+  </div>
+</div>
+
+<script src="{{ '/assets/js/releases.js' | relative_url }}"></script>
