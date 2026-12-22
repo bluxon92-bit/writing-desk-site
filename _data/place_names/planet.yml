@@ -1,0 +1,191 @@
+# Name parts for /tools/planet-name-generator/. Patterns pull from the parts with {key}.
+styles: [
+  {
+    "id": "alien",
+    "label": "Alien",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "{a}'{c}"
+    ],
+    "parts": {
+      "a": [
+        "Xy",
+        "Vra",
+        "Qo",
+        "Zeth",
+        "Ik",
+        "Ula",
+        "Thry",
+        "Nex",
+        "Oru",
+        "Kha",
+        "Ysh"
+      ],
+      "b": [
+        "lar",
+        "thos",
+        "nor",
+        "vax",
+        "quin",
+        "ris",
+        "dun",
+        "meth",
+        "zar"
+      ],
+      "c": [
+        "tal",
+        "ren",
+        "vosh",
+        "ik",
+        "ash"
+      ]
+    }
+  },
+  {
+    "id": "classical",
+    "label": "Classical and mythic",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "{a}{b} {n}"
+    ],
+    "parts": {
+      "a": [
+        "Aur",
+        "Cal",
+        "Hyper",
+        "Ner",
+        "Orph",
+        "Pall",
+        "Sel",
+        "Thal",
+        "Vest",
+        "Cyren",
+        "Ast"
+      ],
+      "b": [
+        "ion",
+        "eia",
+        "ara",
+        "os",
+        "une",
+        "ides",
+        "ea"
+      ],
+      "n": [
+        "Major",
+        "Minor",
+        "Secundus",
+        "Prime"
+      ]
+    }
+  },
+  {
+    "id": "catalogue",
+    "label": "Survey catalogue",
+    "patterns": [
+      "{a}-{n}{l}",
+      "{s} {n}{l}"
+    ],
+    "parts": {
+      "a": [
+        "Kestrel",
+        "Tycho",
+        "Vela",
+        "Harrow",
+        "Lomond",
+        "Corvus",
+        "Meridian"
+      ],
+      "s": [
+        "HX",
+        "KR",
+        "TOI",
+        "LS",
+        "GJ"
+      ],
+      "n": [
+        "12",
+        "47",
+        "186",
+        "209",
+        "451",
+        "832",
+        "1120"
+      ],
+      "l": [
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ]
+    }
+  },
+  {
+    "id": "colony",
+    "label": "Colony world",
+    "patterns": [
+      "New {a}",
+      "{a}'s {b}",
+      "{a}"
+    ],
+    "parts": {
+      "a": [
+        "Providence",
+        "Harbour",
+        "Verity",
+        "Amity",
+        "Ardent",
+        "Concord",
+        "Halloran",
+        "Okafor",
+        "Sorensen",
+        "Tamsin"
+      ],
+      "b": [
+        "Landing",
+        "Reach",
+        "World",
+        "Rest",
+        "Hope"
+      ]
+    }
+  },
+  {
+    "id": "harsh",
+    "label": "Hostile world",
+    "patterns": [
+      "{a}{b}",
+      "{a} {n}"
+    ],
+    "parts": {
+      "a": [
+        "Ash",
+        "Cinder",
+        "Frost",
+        "Rust",
+        "Salt",
+        "Storm",
+        "Dust",
+        "Glass",
+        "Ember",
+        "Shard"
+      ],
+      "b": [
+        "fall",
+        "reach",
+        "waste",
+        "hold",
+        "maw"
+      ],
+      "n": [
+        "IV",
+        "VI",
+        "VII",
+        "IX"
+      ]
+    }
+  }
+]

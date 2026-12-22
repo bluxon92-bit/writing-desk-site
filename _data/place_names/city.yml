@@ -1,0 +1,192 @@
+# Name parts for /tools/city-name-generator/. Patterns pull from the parts with {key}.
+styles: [
+  {
+    "id": "fantasy",
+    "label": "Fantasy",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "{a} {c}"
+    ],
+    "parts": {
+      "a": [
+        "Aldra",
+        "Vel",
+        "Corin",
+        "Thessa",
+        "Ysol",
+        "Mer",
+        "Kaz",
+        "Ilva",
+        "Oren",
+        "Sarn",
+        "Lysa",
+        "Dromm"
+      ],
+      "b": [
+        "mar",
+        "is",
+        "ath",
+        "ium",
+        "dor",
+        "enne",
+        "vantis",
+        "heim",
+        "ora"
+      ],
+      "c": [
+        "Spire",
+        "Citadel",
+        "Gate",
+        "Reach"
+      ]
+    }
+  },
+  {
+    "id": "medieval",
+    "label": "Medieval",
+    "patterns": [
+      "{a}{b}",
+      "King's {n}",
+      "{a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Ald",
+        "Black",
+        "Ember",
+        "High",
+        "Raven",
+        "Stone",
+        "Wolf",
+        "Gold",
+        "Thorn",
+        "Iron",
+        "White"
+      ],
+      "b": [
+        "minster",
+        "bridge",
+        "gate",
+        "burgh",
+        "caster",
+        "haven",
+        "hold",
+        "market",
+        "ford"
+      ],
+      "n": [
+        "Cross",
+        "Bridge",
+        "Harbour",
+        "Market",
+        "Watch",
+        "Ferry"
+      ]
+    }
+  },
+  {
+    "id": "modern",
+    "label": "Modern",
+    "patterns": [
+      "{a} City",
+      "{a}{b}",
+      "Port {a}",
+      "New {a}"
+    ],
+    "parts": {
+      "a": [
+        "Hollis",
+        "Marlow",
+        "Carver",
+        "Ashby",
+        "Lennox",
+        "Vance",
+        "Ellery",
+        "Bellamy",
+        "Sutton",
+        "Kessler",
+        "Delaney",
+        "Mercer"
+      ],
+      "b": [
+        "ton",
+        "field",
+        "burg",
+        "port",
+        "view",
+        "dale"
+      ]
+    }
+  },
+  {
+    "id": "scifi",
+    "label": "Science fiction",
+    "patterns": [
+      "Neo {a}",
+      "{a} Arcology",
+      "{a}-{n}",
+      "{a} Station",
+      "{a} Prime"
+    ],
+    "parts": {
+      "a": [
+        "Kyros",
+        "Halcyon",
+        "Vantage",
+        "Meridian",
+        "Axiom",
+        "Solace",
+        "Tessellate",
+        "Cobalt",
+        "Zenith",
+        "Orison",
+        "Ferro"
+      ],
+      "n": [
+        "7",
+        "9",
+        "12",
+        "21",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "dark",
+    "label": "Gothic and grim",
+    "patterns": [
+      "{a}{b}",
+      "{a} {c}"
+    ],
+    "parts": {
+      "a": [
+        "Mourn",
+        "Ash",
+        "Grim",
+        "Hollow",
+        "Sable",
+        "Cinder",
+        "Blight",
+        "Gallow",
+        "Sorrow",
+        "Rook"
+      ],
+      "b": [
+        "gate",
+        "spire",
+        "wick",
+        "fall",
+        "mire",
+        "moor",
+        "hollow"
+      ],
+      "c": [
+        "Deep",
+        "Sprawl",
+        "Cross",
+        "Quarter"
+      ]
+    }
+  }
+]

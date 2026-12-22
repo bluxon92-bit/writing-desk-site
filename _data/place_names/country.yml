@@ -1,0 +1,149 @@
+# Name parts for /tools/country-name-generator/. Patterns pull from the parts with {key}.
+styles: [
+  {
+    "id": "modern",
+    "label": "Modern-sounding",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "Republic of {a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Vel",
+        "Kor",
+        "Mold",
+        "Zar",
+        "Astr",
+        "Bel",
+        "Dalm",
+        "Est",
+        "Lud",
+        "Mar",
+        "Nov",
+        "Ser",
+        "Tal",
+        "Ard"
+      ],
+      "b": [
+        "avia",
+        "ovia",
+        "ania",
+        "onia",
+        "aria",
+        "istan",
+        "enia",
+        "ara"
+      ]
+    }
+  },
+  {
+    "id": "fantasy",
+    "label": "Fantasy",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "The {c} of {a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Aer",
+        "Cal",
+        "Eld",
+        "Ily",
+        "Myr",
+        "Or",
+        "Syl",
+        "Thar",
+        "Vael",
+        "Ys",
+        "Caer",
+        "Ess"
+      ],
+      "b": [
+        "anor",
+        "endil",
+        "oria",
+        "wyn",
+        "heim",
+        "mere",
+        "ath",
+        "ionne",
+        "or"
+      ],
+      "c": [
+        "Realm",
+        "Dominion",
+        "Marches",
+        "Free Lands"
+      ]
+    }
+  },
+  {
+    "id": "oldworld",
+    "label": "Old World",
+    "patterns": [
+      "{a}{b}",
+      "Grand Duchy of {a}{b}",
+      "{a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Alt",
+        "Brun",
+        "Carin",
+        "Hohen",
+        "Lothar",
+        "Ost",
+        "West",
+        "Vald",
+        "Gris",
+        "Mont"
+      ],
+      "b": [
+        "mark",
+        "land",
+        "burg",
+        "gau",
+        "via"
+      ]
+    }
+  },
+  {
+    "id": "republic",
+    "label": "Unions and federations",
+    "patterns": [
+      "United {p} of {a}{b}",
+      "{a}{b} Federation",
+      "The {a}{b} Union",
+      "Commonwealth of {a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Cor",
+        "Hal",
+        "Mer",
+        "Pan",
+        "Sol",
+        "Ver",
+        "Aur",
+        "Cass",
+        "Dun"
+      ],
+      "b": [
+        "ica",
+        "ora",
+        "ia",
+        "ant",
+        "essa",
+        "and"
+      ],
+      "p": [
+        "Provinces",
+        "States",
+        "Territories",
+        "Cantons"
+      ]
+    }
+  }
+]

@@ -46,6 +46,7 @@ seo:
           <button class="blog-dropdown-option" data-filter="Publishing">Publishing</button>
           <button class="blog-dropdown-option" data-filter="Process">Process</button>
           <button class="blog-dropdown-option" data-filter="Product">Product</button>
+          <button class="blog-dropdown-option" data-filter="World-Building">World-Building</button>
         </div>
       </div>
     </div>
@@ -334,7 +335,7 @@ seo:
   function update() {
     var visible = 0;
     posts.forEach(function(post) {
-      var matchCat    = activeCategory === 'all' || post.dataset.category === activeCategory;
+      var matchCat    = activeCategory === 'all' || post.dataset.category.split(', ').indexOf(activeCategory) !== -1;
       var matchType   = activeType === 'all' || post.dataset.type === activeType;
       var matchSearch = !searchTerm || post.dataset.title.includes(searchTerm) || post.dataset.excerpt.includes(searchTerm);
       if (matchCat && matchType && matchSearch) { post.style.display = ''; visible++; }

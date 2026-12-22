@@ -1,0 +1,174 @@
+# Name parts for /tools/kingdom-name-generator/. Patterns pull from the parts with {key}.
+styles: [
+  {
+    "id": "high",
+    "label": "High fantasy",
+    "patterns": [
+      "{a}{b}",
+      "The Kingdom of {a}{b}",
+      "{a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Aeth",
+        "Bel",
+        "Cal",
+        "Elar",
+        "Gal",
+        "Ithil",
+        "Lor",
+        "Val",
+        "Cor",
+        "Aster",
+        "Serin"
+      ],
+      "b": [
+        "gard",
+        "dor",
+        "ion",
+        "wyn",
+        "oria",
+        "heim",
+        "mont",
+        "and",
+        "ell"
+      ]
+    }
+  },
+  {
+    "id": "medieval",
+    "label": "Medieval",
+    "patterns": [
+      "{a}{b}",
+      "The Crown of {a}{b}",
+      "{d} {a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Ald",
+        "Wess",
+        "North",
+        "East",
+        "Mer",
+        "Stan",
+        "Ead",
+        "Os",
+        "Wyn"
+      ],
+      "b": [
+        "mark",
+        "land",
+        "reach",
+        "mere",
+        "shire",
+        "ric"
+      ],
+      "d": [
+        "Greater",
+        "Old",
+        "Upper"
+      ]
+    }
+  },
+  {
+    "id": "dark",
+    "label": "Dark",
+    "patterns": [
+      "{a}{b}",
+      "The {c} of {a}{b}",
+      "The {e} {c}"
+    ],
+    "parts": {
+      "a": [
+        "Mor",
+        "Nyx",
+        "Vel",
+        "Grim",
+        "Draug",
+        "Mal",
+        "Umbr",
+        "Sable"
+      ],
+      "b": [
+        "gath",
+        "oth",
+        "mire",
+        "ruun",
+        "gard",
+        "vane"
+      ],
+      "c": [
+        "Dominion",
+        "Throne",
+        "Empire",
+        "Realm"
+      ],
+      "e": [
+        "Ashen",
+        "Hollow",
+        "Iron",
+        "Drowned",
+        "Thorned"
+      ]
+    }
+  },
+  {
+    "id": "desert",
+    "label": "Desert",
+    "patterns": [
+      "{a}{b}",
+      "The Sultanate of {a}{b}",
+      "{a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Az",
+        "Qar",
+        "Sah",
+        "Zaf",
+        "Ram",
+        "Nah",
+        "Ky",
+        "Tam"
+      ],
+      "b": [
+        "ir",
+        "ash",
+        "een",
+        "ara",
+        "mar",
+        "ush",
+        "et"
+      ]
+    }
+  },
+  {
+    "id": "frozen",
+    "label": "Northern",
+    "patterns": [
+      "{a}{b}",
+      "The {a}{b} Holds",
+      "{a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Frost",
+        "Hrim",
+        "Skold",
+        "Varg",
+        "Ice",
+        "Bjorn",
+        "Ulf",
+        "Sno"
+      ],
+      "b": [
+        "heim",
+        "gard",
+        "fell",
+        "vik",
+        "mark",
+        "dal"
+      ]
+    }
+  }
+]

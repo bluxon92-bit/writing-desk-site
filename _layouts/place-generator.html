@@ -1,10 +1,5 @@
 ---
 layout: default
-title: "Dragon Name Generator — Powerful Names for Fantasy Dragons"
-description: "Generate fearsome, ancient-sounding names for your fantasy dragons. Free tool for fantasy writers and worldbuilders."
-permalink: /tools/fantasy-name-generator/dragon/
-seo:
-  keyword: dragon name generator
 ---
 
 <style>
@@ -74,24 +69,35 @@ seo:
   .gen-controls{flex-direction:column;align-items:stretch}
   .btn-gen{justify-content:center}
 }
+.gen-output .name-pill{overflow-wrap:anywhere}
 </style>
 
 <div class="tool-hero">
   <div class="tool-hero-inner">
     <div class="tool-label"><span class="tool-label-line"></span><span>Free Writer's Tool</span></div>
-    <h1>Dragon Name <em>Generator</em></h1>
-    <p>Generate powerful, ancient-sounding names for your fantasy dragons. Names that carry weight — from chromatic horrors to noble wyrms to elder gods of the sky.</p>
+    <h1>{{ page.heading }} <em>Generator</em></h1>
+    <p>{{ page.intro }}</p>
   </div>
 </div>
 
+{%- assign gen = site.data.place_names[page.generator] -%}
 <section class="tool-body">
   <div class="tool-body-inner">
     <div class="gen-card">
       <div class="gen-card-head">
-        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-        <h2>Generate Dragon Names</h2>
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <h2>Generate {{ page.heading }}s</h2>
       </div>
       <div class="gen-controls">
+        <div class="ctrl-group">
+          <label for="gen-style">Style</label>
+          <select id="gen-style">
+            <option value="any">Any style</option>
+            {%- for s in gen.styles %}
+            <option value="{{ s.id }}">{{ s.label }}</option>
+            {%- endfor %}
+          </select>
+        </div>
         <div class="ctrl-group">
           <label for="gen-count">How many</label>
           <select id="gen-count">
@@ -117,18 +123,18 @@ seo:
     </div>
     <aside class="tool-sidebar">
       <div class="sidebar-card">
-        <h3>More name generators</h3>
-        <a href="/tools/fantasy-name-generator/" class="sidebar-link">All Fantasy Names →</a>
-        <a href="/tools/fantasy-name-generator/elf/" class="sidebar-link">Elf Name Generator →</a>
-        <a href="/tools/fantasy-name-generator/vampire/" class="sidebar-link">Vampire Name Generator →</a>
-        <a href="/tools/character-name-generator/" class="sidebar-link">Character Name Generator →</a>
-        <a href="/tools/villain-name-generator/" class="sidebar-link">Villain Name Generator →</a>
+        <h3>More place name generators</h3>
+        {%- assign others = "island,city,country,planet,town,kingdom" | split: "," %}
+        {%- for o in others %}{% unless o == page.generator %}
+        <a href="/tools/{{ o }}-name-generator/" class="sidebar-link">{{ o | capitalize }} Name Generator →</a>
+        {%- endunless %}{% endfor %}
+        <a href="/tools/fantasy-name-generator/" class="sidebar-link">Fantasy Name Generator →</a>
       </div>
       <div class="sidebar-card">
-        <h3>Building a character?</h3>
-        <p>Keep your names, traits, and backstory in Writing Desk's Resource Centre — local, private, always to hand while you draft.</p>
+        <h3>Building a world?</h3>
+        <p>Keep your places, maps and notes beside your draft in Writing Desk, so every name stays consistent from chapter to chapter.</p>
         <a href="/download/" class="sidebar-link">Download Writing Desk →</a>
-        <a href="/tools/character-name-generator/" class="sidebar-link">All name generators →</a>
+        <a href="/tools/" class="sidebar-link">All free writing tools →</a>
       </div>
     </aside>
   </div>
@@ -136,78 +142,10 @@ seo:
 
 <section class="tool-seo">
   <div class="seo-inner">
-
-    <h2>Naming your dragon</h2>
-    <p>Dragon names in fantasy fiction occupy a different register from humanoid character names. They need to feel ancient — like a name that's been spoken in awe and terror for a thousand years. The best dragon names have a quality of weight: they feel substantial in the mouth, they suggest scale and power, they imply a history.</p>
-    <p>Most dragon naming conventions draw on elements that signal age and otherness: unusual phoneme combinations, long compound names that suggest titles rather than personal identifiers, or names that translate to something meaningful (Smaug, from Old English, relates to a word for hole-maker or burrower). Whether or not you assign a meaning to your dragon's name, it's worth knowing what the name sounds like it means.</p>
-
-    <h3>Dragons as characters, not set pieces</h3>
-    <p>The shift in modern fantasy toward giving dragons genuine character — personality, history, agenda — changes how their names function. A dragon who is a character needs a name the reader can hold in mind across a whole novel, which means readability matters. The most unpronounceable names work better for offstage terrors than for POV characters or major antagonists.</p>
-    <p>Consider whether your dragon has a 'true name' known only to those with power, and a shorter name used in common speech. This is a useful narrative device that also solves the readability problem.</p>
-
-    {% include bwa-link.html keys="novels" inline=true lead="Building a world as well as a cast?" extra_url="/hubs/characters/" extra_text="character writing guides" %}
+{{ content }}
+    {% include bwa-link.html keys="novels" inline=true lead="Writing the story that happens there?" %}
   </div>
 </section>
 
-<script>
-const names=["Aerdranath","Auranthos","Blazewing","Chrysalix","Cinderscale","Cryovain","Ebonwing","Embervast","Flameheart","Frostmourne","Gargax","Ignivex","Infernus","Iridax","Malchorax","Mordrenax","Noctarion","Obsidivath","Pyrovian","Quildraxis","Razorwing","Scorchmantle","Skullwing","Sorvixian","Thaldraxis","Venomfang","Vexitharax","Voragrimm","Xanathos","Zoldrax","Agathos","Brimstone","Cavernmaw","Dreadfire","Embercrown","Frostvein","Grimscale","Hellwing","Icemantle","Jadeclaw","Kraventhorn","Lavafang","Moltencrest","Nightwing","Obsidianfang","Pyroclast","Quickfire","Rimeglow","Shadowflight","Thundercrest","Umbrafang","Vermithrax","Wraithfire","Xenothax","Yellowfang","Zaphrel","Ashcrown","Blazehorn","Cinderfang","Drakefire","Emberthorn"];
-function getNames(count){
-  const result=[];
-  for(let i=0;i<count;i++) result.push(pick(names));
-  return result;
-}
-</script>
-<script>
-const pick = a => a[Math.floor(Math.random()*a.length)];
-let history = [];
-function generate(){
-  const count = parseInt(document.getElementById('gen-count').value);
-  const names = getNames(count);
-  const output = document.getElementById('gen-output');
-  output.innerHTML = '<div class="name-grid"></div>';
-  const grid = output.querySelector('.name-grid');
-  names.forEach(name=>{
-    const pill = document.createElement('div');
-    pill.className='name-pill';
-    pill.innerHTML=name+'<span class="copy-hint">Click to copy</span>';
-    pill.addEventListener('click',()=>{
-      navigator.clipboard.writeText(name).then(()=>{
-        pill.classList.add('copied');
-        pill.querySelector('.copy-hint').textContent='Copied!';
-        setTimeout(()=>{pill.classList.remove('copied');pill.querySelector('.copy-hint').textContent='Click to copy';},1500);
-      });
-    });
-    grid.appendChild(pill);
-    history.unshift(name);
-  });
-  if(history.length>40)history=history.slice(0,40);
-  document.getElementById('gen-actions').style.display='flex';
-  renderHistory();
-}
-function renderHistory(){
-  const wrap=document.getElementById('gen-history');
-  const list=document.getElementById('history-list');
-  if(!history.length){wrap.style.display='none';return;}
-  wrap.style.display='block';
-  list.innerHTML='';
-  history.forEach(name=>{
-    const tag=document.createElement('span');
-    tag.className='history-tag';
-    tag.textContent=name;
-    tag.addEventListener('click',()=>navigator.clipboard.writeText(name));
-    list.appendChild(tag);
-  });
-}
-document.getElementById('btn-generate').addEventListener('click',generate);
-document.getElementById('btn-regen').addEventListener('click',generate);
-document.getElementById('btn-copy-all').addEventListener('click',()=>{
-  const names=[...document.querySelectorAll('.name-pill')].map(el=>el.firstChild.textContent.trim()).join('\n');
-  navigator.clipboard.writeText(names).then(()=>{
-    const btn=document.getElementById('btn-copy-all');
-    btn.textContent='Copied!';
-    setTimeout(()=>btn.textContent='Copy all',1500);
-  });
-});
-document.getElementById('btn-clear').addEventListener('click',()=>{history=[];renderHistory();});
-generate();
-</script>
+<script type="application/json" id="gen-data">{{ gen | jsonify }}</script>
+<script src="{{ '/assets/js/place-generator.js' | relative_url }}"></script>

@@ -1,0 +1,231 @@
+# Name parts for /tools/island-name-generator/. Patterns pull from the parts with {key}.
+styles: [
+  {
+    "id": "tropical",
+    "label": "Tropical",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b} Cay",
+      "{n} Atoll",
+      "Isla {s}"
+    ],
+    "parts": {
+      "a": [
+        "Ka",
+        "Ma",
+        "Tu",
+        "Ola",
+        "Nai",
+        "Lo",
+        "Pa",
+        "Ve",
+        "Sa",
+        "Moa",
+        "Te",
+        "Ani"
+      ],
+      "b": [
+        "lani",
+        "moa",
+        "ruva",
+        "tika",
+        "waru",
+        "lea",
+        "nui",
+        "roa",
+        "hiva",
+        "mara",
+        "koa"
+      ],
+      "n": [
+        "Coral",
+        "Pearl",
+        "Frangipani",
+        "Turtle",
+        "Lagoon",
+        "Sandbar",
+        "Manta",
+        "Palm"
+      ],
+      "s": [
+        "Verde",
+        "Serena",
+        "Dorada",
+        "Clara",
+        "Paloma",
+        "Brava",
+        "Luna"
+      ]
+    }
+  },
+  {
+    "id": "northern",
+    "label": "Northern and windswept",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "{a} Holm",
+      "{a} Skerry"
+    ],
+    "parts": {
+      "a": [
+        "Skel",
+        "Hav",
+        "Gann",
+        "Raven",
+        "Storm",
+        "Kil",
+        "Orr",
+        "Vaer",
+        "Seal",
+        "Brim",
+        "Fulm",
+        "Cold",
+        "Tern",
+        "Hask"
+      ],
+      "b": [
+        "ay",
+        "sey",
+        "holm",
+        "wick",
+        "ness",
+        "strand",
+        "garth",
+        "vik"
+      ]
+    }
+  },
+  {
+    "id": "fantasy",
+    "label": "Fantasy",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "The Isle of {a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Ael",
+        "Vor",
+        "Ith",
+        "Cael",
+        "Myr",
+        "Osh",
+        "Ere",
+        "Thal",
+        "Ys",
+        "Nar",
+        "Ilm",
+        "Quel",
+        "Dor"
+      ],
+      "b": [
+        "ara",
+        "wen",
+        "andor",
+        "eth",
+        "ion",
+        "oss",
+        "mere",
+        "ys",
+        "and",
+        "ur",
+        "ienne"
+      ]
+    }
+  },
+  {
+    "id": "pirate",
+    "label": "Pirate and adventure",
+    "patterns": [
+      "{a} Island",
+      "{a} Cay",
+      "{p}'s {f}",
+      "Isle of {q}"
+    ],
+    "parts": {
+      "a": [
+        "Skull",
+        "Gallows",
+        "Parrot",
+        "Cutlass",
+        "Doubloon",
+        "Kraken",
+        "Mutiny",
+        "Powder",
+        "Wreckers'",
+        "Marooner's",
+        "Black Sand"
+      ],
+      "q": [
+        "Skulls",
+        "Gallows",
+        "Parrots",
+        "Cutlasses",
+        "Doubloons",
+        "the Kraken",
+        "Mutiny",
+        "Wrecks",
+        "the Marooned"
+      ],
+      "p": [
+        "Blackwater",
+        "Morgan",
+        "Flint",
+        "Red Anne",
+        "Kettle",
+        "Crowe",
+        "Salt Meg",
+        "Harrow"
+      ],
+      "f": [
+        "Rest",
+        "Folly",
+        "Bounty",
+        "Grave",
+        "Refuge",
+        "Luck"
+      ]
+    }
+  },
+  {
+    "id": "real",
+    "label": "Real-sounding",
+    "patterns": [
+      "{a} Island",
+      "St {p}'s Isle",
+      "{a}{b}",
+      "Little {a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Ash",
+        "Bramble",
+        "Heron",
+        "Linden",
+        "Mar",
+        "Ferry",
+        "Otter",
+        "Curlew",
+        "Alder",
+        "Wether"
+      ],
+      "b": [
+        "sey",
+        "ey",
+        "holm",
+        "rock"
+      ],
+      "p": [
+        "Aldhelm",
+        "Brannoc",
+        "Ennor",
+        "Teilo",
+        "Hilda",
+        "Cuthman",
+        "Elwyn"
+      ]
+    }
+  }
+]

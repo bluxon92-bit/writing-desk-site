@@ -1,0 +1,200 @@
+# Name parts for /tools/town-name-generator/. Patterns pull from the parts with {key}.
+styles: [
+  {
+    "id": "english",
+    "label": "English village",
+    "patterns": [
+      "{a}{b}",
+      "{a}{b}",
+      "Little {a}{b}",
+      "{a}{b}-on-{r}"
+    ],
+    "parts": {
+      "a": [
+        "Ash",
+        "Alder",
+        "Birch",
+        "Elm",
+        "Fern",
+        "Hazel",
+        "Oak",
+        "Thorn",
+        "Willow",
+        "Stan",
+        "Amber",
+        "Har",
+        "Mill",
+        "Wen"
+      ],
+      "b": [
+        "ford",
+        "ley",
+        "ton",
+        "by",
+        "wick",
+        "combe",
+        "stead",
+        "thorpe",
+        "bury",
+        "field"
+      ],
+      "r": [
+        "Sea",
+        "Water",
+        "the-Wold",
+        "the-Marsh"
+      ]
+    }
+  },
+  {
+    "id": "coastal",
+    "label": "Coastal",
+    "patterns": [
+      "{a} {b}",
+      "{a}{c}",
+      "Port {a}"
+    ],
+    "parts": {
+      "a": [
+        "Gull",
+        "Salt",
+        "Kittiwake",
+        "Pilchard",
+        "Anchor",
+        "Lantern",
+        "Driftwood",
+        "Herring",
+        "Tern"
+      ],
+      "b": [
+        "Bay",
+        "Cove",
+        "Harbour",
+        "Point",
+        "Sands"
+      ],
+      "c": [
+        "haven",
+        "mouth",
+        "quay",
+        "wick"
+      ]
+    }
+  },
+  {
+    "id": "frontier",
+    "label": "Frontier",
+    "patterns": [
+      "{a} {b}",
+      "{p}'s {b}",
+      "{a} {b}"
+    ],
+    "parts": {
+      "a": [
+        "Dry",
+        "Copper",
+        "Broken",
+        "Silver",
+        "Dust",
+        "Lone",
+        "Red",
+        "Sweetwater",
+        "Bitter"
+      ],
+      "b": [
+        "Gulch",
+        "Creek",
+        "Crossing",
+        "Springs",
+        "Ridge",
+        "Flats",
+        "Bend"
+      ],
+      "p": [
+        "Harlan",
+        "Mercy",
+        "Boone",
+        "Delia",
+        "Quill",
+        "Abbott"
+      ]
+    }
+  },
+  {
+    "id": "fantasy",
+    "label": "Fantasy village",
+    "patterns": [
+      "{a}{b}",
+      "{a}'s {c}",
+      "{a}{b}"
+    ],
+    "parts": {
+      "a": [
+        "Bramble",
+        "Candle",
+        "Fox",
+        "Moss",
+        "Honey",
+        "Owl",
+        "Thistle",
+        "Nettle",
+        "Barley",
+        "Wren"
+      ],
+      "b": [
+        "hollow",
+        "brook",
+        "meadow",
+        "glen",
+        "barrow",
+        "dell",
+        "mead"
+      ],
+      "c": [
+        "Rest",
+        "Crossing",
+        "End",
+        "Well"
+      ]
+    }
+  },
+  {
+    "id": "smalltown",
+    "label": "Small-town America",
+    "patterns": [
+      "{a}{b}",
+      "{a} Falls",
+      "{p}ville",
+      "{a} Springs"
+    ],
+    "parts": {
+      "a": [
+        "Cedar",
+        "Maple",
+        "Pine",
+        "Fair",
+        "Green",
+        "Clear",
+        "Mill",
+        "Haven",
+        "Linwood"
+      ],
+      "b": [
+        "wood",
+        "field",
+        "view",
+        "brook",
+        "ton",
+        "port"
+      ],
+      "p": [
+        "Harper",
+        "Coles",
+        "Dawson",
+        "Millers",
+        "Ashton",
+        "Garner"
+      ]
+    }
+  }
+]
