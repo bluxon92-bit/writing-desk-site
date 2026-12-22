@@ -42,7 +42,7 @@ Pick the form that fits your story, and give the reader a way to see it. The nex
 
 ## How do you give society a face?
 
-Work through these in order:
+Here are a few actionable tips you can work through:
 
 1. **Choose one institution or group to carry the weight.** The Ministry of Truth in *Nineteen Eighty-Four*, the Capitol in *The Hunger Games*, the town council in *An Enemy of the People*. A named, specific body is easier to dramatise than a general "system".
 2. **Put a person in front of it.** A single character who enforces, embodies or defends the society gives the protagonist someone to face on the page. In *Les Misérables*, the police inspector Javert makes the law personal, and the novel's long pursuit gives its themes a shape. Our guide to [antagonists and foil characters](/blog/antagonist-foil-character/) shows how to build one.

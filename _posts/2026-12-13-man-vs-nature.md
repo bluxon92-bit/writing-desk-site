@@ -32,8 +32,8 @@ Nature shows up in five main forms. Each has its own pressure and its own publis
 | Weather and climate | Cold, heat, storms and drought wear down the body and the options | "To Build a Fire" by Jack London; Sebastian Junger's *The Perfect Storm* |
 | Terrain and wilderness | Distance, isolation and the lack of tools turn small mistakes into crises | Gary Paulsen's *Hatchet*; Cheryl Strayed's memoir *Wild* |
 | Animals | A creature with its own needs and no interest in the protagonist's plans | Ernest Hemingway's *The Old Man and the Sea*; Herman Melville's *Moby-Dick*; Yann Martel's *Life of Pi*; Peter Benchley's *Jaws* |
-| Natural disaster | A sudden force reshapes the world and the protagonist's priorities | N.K. Jemisin's *The Fifth Season* |
-| Hostile or alien environment | A place built on rules the character has to learn | Frank Herbert's *Dune*; Andy Weir's *The Martian*; Jeff VanderMeer's *Annihilation* |
+| Natural disaster | A sudden force reshapes the world and the protagonist's priorities | [N.K. Jemisin's *The Fifth Season* ](https://www.litloop.co/blog/the-fifth-season-review/)|
+| Hostile or alien environment | A place built on rules the character has to learn | [Frank Herbert's *Dune*](https://www.litloop.co/blog/all-dune-books-ranked/); Andy Weir's *The Martian*; Jeff VanderMeer's *Annihilation* |
 
 Each form asks something different of you as the writer. A storm is over in hours, and a desert planet can fill a series. An animal can behave like a character, while a blizzard can only escalate. Choose the form that gives your protagonist the pressure you want to explore.
 
