@@ -268,7 +268,6 @@ World building is how you develop a setting, especially an invented one. Setting
 Know more than you show. Then choose the details your character would notice today, wanting what they want, and let those do the work. The rest stays in your notes, holding everything up.
 
 **Related reading:**
-- [World building questions](/blog/world-building-questions/)
 - [Show, don't tell](/blog/show-dont-tell/)
 - [What is exposition?](/blog/what-is-exposition/)
 - [Man vs nature](/blog/man-vs-nature/)
