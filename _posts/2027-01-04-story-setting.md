@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Story Setting: How to Build a World Your Readers Believe In"
-date: 2027-01-03
+date: 2026-12-28
 category: World-Building
 type: Guide
 image: "https://res.cloudinary.com/dnkddcxrt/image/upload/v1797978489/misty_moorland_house_nid0lp.jpg"
@@ -16,15 +16,15 @@ seo:
 ---
 
 
-Thomas Hardy gives the whole first chapter of *The Return of the Native* to a stretch of heathland at dusk. Nobody speaks. By the end of it you know that Egdon Heath is ancient, dark and indifferent to the people on it, and you suspect some of them will struggle to get away.
+World building isn't just for epic fantasy. Creating a setting for your story that is believable, in which your characters can become alive, can navigate their wants and desires, conflicts and resolutions is just as important as [creating believable characters](/blog/character-motivation/) in themselves. The art to this is about adding just the right amount of detail to give the world dimension, enough to add to the story but not so much that it gets in the way. 
 
-That is setting doing the heavy lifting. It can threaten, tempt, trap and reveal, in a village comedy as much as a space opera. It can also sit there like painted scenery while your characters talk in front of it.
+Creating an effective setting for your story is just as much about choosing the right setting as it is in your descriptions of it. A conversation about love and loss doesn't need to take place atop an erupting volcano, a battle against evil shouldn't happen in the kitchen.
 
-Let's make sure yours does the first thing.
+For example, Thomas Hardy gives the whole first chapter of *The Return of the Native* to a stretch of heathland at dusk. Nobody speaks. By the end of it you know that Egdon Heath is ancient, dark and indifferent to the people on it, and you suspect some of them will struggle to get away. [The setting is a threat in itself](/blog/man-vs-nature/) and sets the tone for the rest of the book. 
 
 ## What is the setting of a story?
 
-The setting of a story is the time, place and circumstances in which its events happen. It covers the physical location, the historical moment, the weather and season, and the society your characters live in, with its rules, money, manners and beliefs.
+The setting of a story is the time, place, and circumstances in which its events happen. It covers the physical location, the historical moment, the weather and season, and the society your characters live in, with its rules, money, manners and beliefs.
 
 You may also see it called the story world, the milieu or the backdrop.
 
