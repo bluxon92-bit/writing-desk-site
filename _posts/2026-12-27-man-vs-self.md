@@ -11,16 +11,11 @@ seo:
   keyword: character vs self
 ---
 
-<!--
-DRAFT NOTES (delete before publishing)
-- Terminology: the title keeps "man vs self" as the established term. Body also uses character vs self and internal conflict.
-- Sibling pages to link once live: /blog/man-vs-nature/ and /blog/man-vs-society/.
-- The "Lie / Ghost / Want / Need" framework is attributed to K.M. Weiland (Creating Character Arcs, 2016) and John Truby (the ghost). Check you are happy with the wording before publishing.
--->
+Conflict is at the heart of every great story. But, it doesn't have to be some grand world-ending threat, a war or a physical fight between two characters. In fact, often one of the most effective styles of conflict a writer can leverage in their storytelling is one that's is more subtle, more insidious. Where a character's own wants and needs are at odds. This is internal conflict, the conflict between a character and themselves. 
 
-Macbeth knows what the murder will cost. He says so before he does it, and he does it anyway. Shakespeare gives him no outside force to blame: the fight is between his ambition and his conscience, and the audience watches both sides lose something. By the time Lady Macbeth is sleepwalking and scrubbing at her hands, the conflict has moved from the stage into the body.
+Macbeth knows what the murder will cost. He says so before he does it, and he does it anyway. Shakespeare gives him no outside force to blame: the fight is between his ambition and his conscience, and the audience watches both sides as they oscillate back and forth in an inevitable losing battle. By the time Lady Macbeth is sleepwalking and scrubbing at her hands, the conflict has moved from the mind and become physical, the internal conflict shown via the body.
 
-That is man vs self, also called character vs self or internal conflict. This guide covers what it is, the kinds of inner conflict a character can carry, a framework for building one, techniques for putting it on the page and how to link it to your plot. It finishes with common mistakes and how to fix them.
+That is man vs self, also called character vs self or internal conflict. In this guide we take a closer look at he kinds of inner conflict a character can carry, as well as the frameworks for building and developing inner conflict on the page. 
 
 ## What is man vs self conflict?
 
