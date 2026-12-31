@@ -16,7 +16,7 @@ seo:
 <div class="legal-hero page-wrap">
   <p class="eyebrow">Legal</p>
   <h1>Privacy Policy</h1>
-  <p class="legal-subtitle">Last updated: October 2026</p>
+  <p class="legal-subtitle">Last updated: December 2026</p>
 </div>
 
 <section class="legal-body page-wrap">
@@ -46,7 +46,7 @@ seo:
 
       <h2 id="overview">1. Overview</h2>
       <p>Writing Desk is a native macOS application, with a companion app for iPhone, iPad and Android tablets and phones. On the Mac, your manuscript lives as a file on your own machine. Unless you choose to send something to Formatter or sync it to your phone (both explained below), your writing is not transmitted to our servers. We never use it to train AI models, and neither does anyone else.</p>
-      <p>The data we do collect is limited to what's necessary to operate the service: account information, the notes, books and documents you choose to sync, a record of which of your devices are signed in, anonymised usage analytics in the desktop app and Formatter, and brief operational logs from AI API calls.</p>
+      <p>The data we do collect is limited to what's necessary to operate the service: account information, the notes, books and documents you choose to sync, a record of which of your devices are signed in, anonymised usage analytics in the desktop app and Formatter, a record of the days you use the apps (which you can turn off), and brief operational logs from AI API calls.</p>
 
       <h2 id="manuscript">2. Your manuscript</h2>
       <p>Writing Desk stores your manuscript as a <code>.docx</code> file and a companion <code>.wdjson</code> sidecar file on your Mac. These files stay on your machine unless you choose to send a copy to Formatter (section 5) or turn on syncing to your phone (section 3). They are not otherwise uploaded to, synced with, or stored on Writing Desk's servers.</p>
@@ -63,9 +63,10 @@ seo:
         <li><strong>Documents:</strong> only the Markdown, standalone Writing Desk and Word (<code>.docx</code>) documents you choose to sync from your Mac, one file at a time. Nothing syncs unless you switch it on for that file, and the location of a file on your Mac is never sent to us</li>
         <li><strong>Edits made on your phone:</strong> sent back to your account so your Mac can offer them to you as changes to accept or reject</li>
         <li><strong>Device record:</strong> each app records that it is signed in to your account, with a random device identifier, the type of device (phone or computer), the platform (iOS, Android or macOS), the app version and when it was last active</li>
+        <li><strong>Days used:</strong> the Mac and phone apps record which days you use them, on what kind of device (Mac, iOS or Android), and whether you did anything beyond opening the app. This is linked to your account and never includes your writing. You can turn it off under Privacy, in Account settings on the Mac or in the menu on your phone. The switch applies to both</li>
       </ul>
       <p>We do not read your notes, books or documents, we do not share them, and they are never used to train AI models. You can remove a synced book or document from your phone at any time, and deleting your account removes everything stored for it (section 6).</p>
-      <p>The phone app does not currently include usage analytics, advertising or third-party tracking, and it does not send your writing to any AI service.</p>
+      <p>Apart from the days-used record above, the phone app does not include usage analytics. It has no advertising or third-party tracking, and it does not send your writing to any AI service.</p>
       <p>Your device's own backup (for example iCloud Backup or Google's Android backup) may include the app's local data. Those backups are handled by Apple or Google under their own policies, not by us.</p>
 
       <h2 id="ai">4. AI features</h2>
@@ -82,7 +83,7 @@ seo:
 
       <h2 id="export">5. Print-ready export &amp; Formatter</h2>
       <p>Generating a professionally typeset print-ready PDF requires server-side processing — this is the nature of the task and cannot be done entirely on-device. This work happens in <strong>Writing Desk Formatter</strong>, our companion web app.</p>
-      <p>When you send a manuscript to Formatter for typesetting — using "Typeset &amp; Print" from the desktop app, by turning on phone sync for a book, or by uploading directly:</p>
+      <p>When you send a manuscript to Formatter for typesetting — using "Send to Formatter" from the desktop app, by turning on phone sync for a book, or by uploading directly:</p>
       <ul>
         <li>A copy of your manuscript is transmitted to our servers over an encrypted connection and stored so Formatter can display it, let you adjust layout, and generate exports</li>
         <li>We do not read, review, analyse, or otherwise use your manuscript content for any purpose beyond providing the typesetting and export service you've asked for</li>
@@ -104,15 +105,17 @@ seo:
         <li>A hashed password (we never store your password in plain text)</li>
         <li>Your subscription plan and billing status (payment processing is handled by Stripe — we do not store card details)</li>
         <li>The date your account was created</li>
+        <li>If you sign up in the phone app, the type of computer you use (Mac, Windows or none), whether you asked to receive our emails, and whether you joined the Windows waiting list</li>
       </ul>
       <p>All payment processing is handled by Stripe, a PCI-DSS Level 1 certified payment processor — the highest level of certification in the payments industry. Your card details are sent directly to Stripe and never pass through or touch our servers.</p>
       <p>We use your email address to send account-related communications (receipts, subscription updates, password resets). We do not send marketing email without your explicit opt-in.</p>
-      <p>You can delete your account at any time from within account settings in the Mac app, or from the menu in the phone app (Menu, then Delete account). Deletion removes your account and everything stored for it, including your notes, synced books and documents, Formatter library, exports and device records, and cancels any active subscription. It is carried out as soon as you confirm, and in any case within 30 days. If you cannot get into the app, email <a href="mailto:help@writingdeskapp.com">help@writingdeskapp.com</a> from the address on your account and we will delete it for you. Deleting the app from your device on its own does not delete your account.</p>
+      <p>You can delete your account at any time from within account settings in the Mac app, or from the menu in the phone app (Menu, then Delete account). Deletion removes your account and everything stored for it, including your notes, synced books and documents, Formatter library, exports, device records and days-used record, and cancels any active subscription. It is carried out as soon as you confirm, and in any case within 30 days. If you cannot get into the app, email <a href="mailto:help@writingdeskapp.com">help@writingdeskapp.com</a> from the address on your account and we will delete it for you. Deleting the app from your device on its own does not delete your account. Deleting your account does not remove you from our mailing list: use the unsubscribe link in any of our emails, or email us.</p>
 
       <h2 id="analytics">7. In-app usage analytics</h2>
       <p>The Writing Desk desktop app and Formatter collect anonymised usage analytics — standard telemetry used to operate and improve the service. This is how we learn which features get used, where people drop off during onboarding, and how the app is used day to day, so we can make it better.</p>
       <p><strong>This never includes your manuscript, chapter text, or any content you write.</strong> It's limited to feature-level events — for example, "chapter review run" or "EPUB exported" — plus an anonymised identifier used to connect your activity within your own account across the desktop app and Formatter.</p>
-      <p>This is handled through <strong>PostHog</strong>, hosted in the EU. Because this data is anonymised and limited to operating the service, it falls within normal use needed to run the product and doesn't require a separate consent step under UK GDPR — it's disclosed here instead. If you'd like more detail on exactly what's collected, email us and we're happy to walk through it.</p>
+      <p><strong>Days used.</strong> Separately from the above, the Mac and phone apps record the days you use them, as described in section 3. This record is held with your account in our Supabase database, not in PostHog, and you can turn it off under Privacy in either app. Turning it off does not affect the feature-level events described above.</p>
+      <p>The feature-level events are handled through <strong>PostHog</strong>, hosted in the EU. Because this event data is anonymised and limited to operating the service, it falls within normal use needed to run the product and doesn't require a separate consent step under UK GDPR — it's disclosed here instead. If you'd like more detail on exactly what's collected, email us and we're happy to walk through it.</p>
 
       <h2 id="website">8. Website analytics</h2>
       <p>The Writing Desk website uses <strong>Google Analytics 4</strong> to collect anonymised usage data — pages visited, time on page, device type, and approximate location (country/region level). This data helps us understand how the site is used and improve it.</p>
@@ -120,7 +123,8 @@ seo:
       <p>We use a cookie consent notice on first visit. See our <a href="{{ '/cookies/' | relative_url }}">Cookie Policy</a> for full details.</p>
 
       <h2 id="email">9. Email and mailing list</h2>
-      <p>If you sign up for Writing Desk updates or download a free resource from this site, your email address will be added to our mailing list. You can unsubscribe at any time via the link in any email we send. We will never sell or share your email address with third parties.</p>
+      <p>Your email address is added to our mailing list if you sign up for Writing Desk updates, download a free resource from this site, opt in to our emails when you create an account, or join the Windows waiting list. You can unsubscribe at any time via the link in any email we send.</p>
+      <p>We use <strong>EmailOctopus</strong> to manage the mailing list. For account holders on the list, we share your email address, sign-up date, trial end date, the platform you signed up on, the type of computer you use and account status (for example, whether you have connected the Mac app), so that we send emails that are relevant to you. We use <strong>Resend</strong> to send emails such as the Mac download link. We never sell your email address, and we share it only with the providers that run these services for us.</p>
 
       <h2 id="third-party">10. Third-party services</h2>
       <p>Writing Desk uses the following third-party services. Each has its own privacy policy.</p>
@@ -129,6 +133,8 @@ seo:
         <li><strong>Supabase</strong> — hosts our database, sign-in and file storage, including your account, notes and synced writing. Our Supabase project is hosted in the EU (Ireland). Policy: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
         <li><strong>Stripe</strong> — handles subscription payments, PCI-DSS Level 1 certified. We do not store payment card details. Policy: <a href="https://stripe.com/gb/privacy" target="_blank" rel="noopener">stripe.com/gb/privacy</a></li>
         <li><strong>PostHog</strong> — anonymised in-app usage analytics for the desktop app and Formatter, EU-hosted. Policy: <a href="https://posthog.com/privacy" target="_blank" rel="noopener">posthog.com/privacy</a></li>
+        <li><strong>EmailOctopus</strong> — manages our mailing list and sends our emails. Policy: <a href="https://emailoctopus.com/legal/privacy" target="_blank" rel="noopener">emailoctopus.com/legal/privacy</a></li>
+        <li><strong>Resend</strong> — delivers emails such as the Mac download link. Policy: <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener">resend.com/legal/privacy-policy</a></li>
         <li><strong>Google Analytics 4</strong> — anonymised website analytics. Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
         <li><strong>iCloud / Dropbox</strong> — optional cloud sync, used only if you configure it. Data is governed by your agreement with those services.</li>
         <li><strong>Apple App Store / Google Play</strong> — distribute the phone app. They receive download information under their own policies; we do not receive your payment details from them.</li>

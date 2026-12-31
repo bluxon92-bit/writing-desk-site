@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How to Make a Fantasy Map: A Novelist's Guide"
+title: A Guide to Creating Your Fantasy Novel's Map
 date: 2027-01-10
 category: World-Building
 type: Guide

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Fantasy Magic Systems: How to Build Rules That Work"
+title: How to Create Fantasy Magic Systems
 date: 2027-01-03
 category: World-Building
 type: Guide

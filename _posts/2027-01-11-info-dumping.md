@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Info Dumping in Writing: How to Spot It and Fix It"
+title: How to Spot Info Dumping in Your Writing and Fix It
 date: 2027-01-24
 category: World-Building
 type: Guide
